@@ -81,6 +81,6 @@ Use this application only for content you own or are authorized to download. Res
 
 **Stay safe my G ♱**
 
-<sub>Made with ♱ by fedevkq0</sub>
+<sub>Made ♱ by fedevkq0</sub>
 
 </div>
