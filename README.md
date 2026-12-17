@@ -1,61 +1,86 @@
 <div align="center">
 
-<img src="banner.png" width="320" alt="Pirate Every video banner">
+<img src="banner.png" alt="Pirate Every Video" width="220">
 
-# ♱ Pirate Every video ♱
+# ♱ Pirate Every Video ♱
 
-*Waiting to pirate some videos*
+### Your media. Your way.
 
-![Windows](https://img.shields.io/badge/Windows-0d0d0d?style=for-the-badge&logo=windows&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=white)
-![No Login](https://img.shields.io/badge/No_Login-8b0000?style=for-the-badge)
+A dark-themed Windows desktop downloader for supported online media.
+
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-1f6feb?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![yt--dlp](https://img.shields.io/badge/Powered%20by-yt--dlp-222222?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp)
 
 **Made by fedevkq0**
 
-[**⬇ Download the .exe**](../../releases/latest)
+[⬇️ Download latest version](../../releases/latest) · [🐛 Report a bug](../../issues) · [📦 View releases](../../releases)
 
 </div>
 
 ---
 
-## 🕯️ Features
+## ✨ Features
 
-| | |
-|---|---|
-| 🩸 **YouTube** | Up to 4K 60fps when available |
-| 🖤 **TikTok** | With or without watermark |
-| 🦇 **Twitter / X** | Videos, GIFs and photos |
-| 🔮 **Video info** | Max quality and estimated size |
-| ⚡ **Live stats** | Downloaded MB and speed |
-| 🎧 **Atmosphere** | Adjustable dark ambient sound |
-| 🗡️ **Cursors** | Normal, Sword or UwU |
+| Feature | Details |
+|:--|:--|
+| 🎬 **YouTube** | Downloads up to 4K/60 FPS when the source provides it. |
+| 🎵 **TikTok** | Watermark options, with a third-party fallback when needed. |
+| 𝕏 **Twitter / X** | Supports video, GIF and photo links. |
+| ℹ️ **Media details** | Shows available quality and estimated file size when available. |
+| 📊 **Download progress** | Displays downloaded size and transfer speed. |
+| 🌙 **Appearance** | Dark interface, ambient sound and selectable cursors. |
 
-## ⛧ Requirements
+## 🚀 Download and install
 
-The `.exe` needs **FFmpeg** and **Deno**:
+1. Open the **[latest release](../../releases/latest)**.
+2. Download the Windows executable attached to that release.
+3. Install the external tools listed below if they are not already installed.
+4. Launch the executable.
 
-```bash
-winget install Gyan.FFmpeg
-winget install DenoLand.Deno
+> **Important:** FFmpeg and Deno are external dependencies. They are not bundled into the application and must be installed separately and available on your Windows `PATH`.
+
+### Install dependencies
+
+On Windows, you can install them with [Windows Package Manager (`winget`)](https://learn.microsoft.com/windows/package-manager/winget/):
+
+```powershell
+winget install -e --id Gyan.FFmpeg
+winget install -e --id DenoLand.Deno
 ```
 
-## 🌑 Build By Yourself
+After installation, close and reopen the application (or restart Windows) so the updated `PATH` is detected.
 
-1. Install [Python](https://www.python.org/downloads/)
-2. Double-click `Build By Yourself.bat`
-3. Your exe is waiting in the `dist` folder
+## 🛠️ Build from source
 
-## 👁️ Good to know
+1. Install Python 3 and make sure the Python launcher (`py`) is available.
+2. Install FFmpeg and Deno using the instructions above.
+3. Clone or download this repository.
+4. Run `Build By Yourself.bat`.
+5. The script builds the executable in `dist\PirateEveryVideo.exe` and copies a renamed version to a folder on your Desktop.
 
-- No account is needed. Private or restricted content will not download.
-- If TikTok asks for a login, the app falls back to the third-party service **tikwm.com**, which receives the video link.
+The build script installs the packages listed in `requirements.txt` and PyInstaller.
+
+## 🌐 Supported platforms
+
+The application currently recognizes links from **YouTube, TikTok and Twitter/X**. Availability, quality and access restrictions depend on the source platform. Private, restricted or otherwise inaccessible content may not be downloadable.
+
+## 🔒 Privacy and third-party services
+
+- No account is required by the application for ordinary supported downloads.
+- If the TikTok fallback is used, the video URL is sent to the third-party service **tikwm.com** to retrieve download information.
+- yt-dlp and gallery-dl communicate with the relevant platforms to retrieve media. Review their documentation and the applicable platform terms.
+
+## ⚠️ Disclaimer
+
+Use this application only for content you own or are authorized to download. Respect copyright, privacy and each platform's terms of service. This project is not affiliated with YouTube, TikTok, X, Twitter, FFmpeg, Deno, yt-dlp or gallery-dl.
 
 ---
 
 <div align="center">
 
-> Only download content you own or have permission to save.
-
 **Stay safe my G ♱**
+
+<sub>Made with ♱ by fedevkq0</sub>
 
 </div>
